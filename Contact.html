@@ -1,0 +1,30 @@
+<!-- Contact Section -->
+        <section id="contact" class="section py-16 px-6 bg-gray-50">
+            <div class="container mx-auto max-w-4xl">
+                <h2 class="text-3xl font-bold text-center mb-12">Contact Us</h2>
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <form id="contact-form" onsubmit="handleContact(event)">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-bold mb-2">សូមបញ្ចូលឈ្មោះពេញ</label>
+                                <input type="text" placeholder="បញ្ចូលឈ្មោះរបស់អ្នក..." class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-2">អ៊ីមែល</label>
+                                <input type="email" placeholder="បញ្ចូលអ៊ីមែល..." class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-bold mb-2">សាររបស់អ្នក</label>
+                            <textarea rows="5" placeholder="សរសេរសារទីនេះ..." class="w-full px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-blue-600 text-white w-full py-3 rounded-lg font-bold hover:bg-blue-700 transition shadow-md">ផ្ញើសារឥឡូវនេះ</button>
+                    </form>
+                    <div id="success-message" class="hidden mt-4 p-4 bg-green-100 text-green-700 rounded-lg text-center font-bold">
+                        សូមអរគុណ! យើងនឹងទាក់ទងត្រឡប់ទៅអ្នកវិញឆាប់ៗ។
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
